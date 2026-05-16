@@ -1,0 +1,1 @@
+worker: python indomaret_bot.py
